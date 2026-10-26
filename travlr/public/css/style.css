@@ -79,10 +79,7 @@ img {
 #navigation li a {
   color: #fff;
   display: block;
-  font:
-    bold 14px/48px Arial,
-    Helvetica,
-    sans-serif;
+  font: bold 14px/48px Arial, Helvetica, sans-serif;
   height: 49px;
   text-decoration: none;
   text-transform: uppercase;
@@ -103,10 +100,7 @@ img {
 }
 #contents h1 {
   color: #316e66;
-  font:
-    26px/30px "Times New Roman",
-    Times,
-    serif;
+  font: 26px/30px "Times New Roman", Times, serif;
   margin: 18px 0 20px;
   padding-left: 2px;
   text-transform: uppercase;
@@ -114,10 +108,7 @@ img {
 #contents div.body h1,
 #contents h2 {
   color: #316e66;
-  font:
-    30px/30px "Times New Roman",
-    Times,
-    serif;
+  font: 30px/30px "Times New Roman", Times, serif;
   margin: 0 0 18px;
   text-transform: uppercase;
 }
@@ -212,10 +203,7 @@ hr {
   text-transform: uppercase;
 }
 #main div.box h4 {
-  font:
-    22px/24px "Times New Roman",
-    Times,
-    serif;
+  font: 22px/24px "Times New Roman", Times, serif;
   font-weight: normal;
   margin: 6px 0 0;
 }
@@ -311,10 +299,7 @@ hr {
 #rooms .rate {
   color: #316e66;
   display: inline-block;
-  font:
-    16px/35px "Times New Roman",
-    Times,
-    serif;
+  font: 16px/35px "Times New Roman", Times, serif;
   height: 35px;
   width: 138px;
   border: 1px solid #5a4535;
@@ -341,10 +326,7 @@ hr {
 }
 #foods li > div.infos p span {
   display: block;
-  font:
-    22px/22px "Times New Roman",
-    Times,
-    serif;
+  font: 22px/22px "Times New Roman", Times, serif;
 }
 #foods li > div.infos:hover span.cover {
   background: url(../images/bg-foodInfos.png) repeat;
@@ -387,10 +369,7 @@ hr {
 #news > div span {
   color: #5a4535;
   display: block;
-  font:
-    15px/24px "Times New Roman",
-    Times,
-    serif;
+  font: 15px/24px "Times New Roman", Times, serif;
   margin-bottom: 30px;
 }
 #news > div span.author {
@@ -509,7 +488,6 @@ hr {
   text-align: right;
 }
 #footer ul.navigation {
-  float: left;
   display: inline-block;
   list-style: none;
   margin: 0;
@@ -541,7 +519,6 @@ hr {
 }
 /** Connect **/
 #connect {
-  float: right;
   display: inline-block;
   line-height: 26px;
   margin: 12px 0 0;
