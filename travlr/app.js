@@ -7,12 +7,14 @@ var logger = require("morgan");
 var indexRouter = require("./app_server/routes/index");
 var usersRouter = require("./app_server/routes/users");
 var travelRouter = require("./app_server/routes/travel");
+var roomsRouter = require("./app_server/routes/rooms");
+
 var handlebars = require("hbs");
 
 var app = express();
 
 // view engine setup
-app.set("views", path.join(__dirname, "views"));
+app.set("views", path.join(__dirname, "app_server", "views"));
 app.set("view engine", "hbs");
 
 // register partials for handlebars (https://www.npmjs.com/package/hbs)
@@ -22,12 +24,12 @@ app.use(logger("dev"));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
-app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/", indexRouter);
 app.use("/users", usersRouter);
 app.use("/travel", travelRouter);
-
+app.use("/rooms", roomsRouter);
+app.use(express.static(path.join(__dirname, "public")));
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
   next(createError(404));
