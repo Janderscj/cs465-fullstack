@@ -3,6 +3,6 @@ var router = express.Router();
 var controller = require("../controllers/rooms");
 
 /* GET rooms page */
-router.get("/", controller.Rooms);
+router.get("/", controller.getRooms);
 
 module.exports = router;

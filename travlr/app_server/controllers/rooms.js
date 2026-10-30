@@ -5,13 +5,13 @@ var rooms = JSON.parse(
 );
 
 /*Get Rooms View */
-const Rooms = (req, res) => {
+const getRooms = (req, res) => {
   res.render("rooms", {
-    title: "Rooms - Travlr Getaways Website Template",
+    title: "Rooms",
     currentPage: "rooms",
     rooms,
     isRooms: true,
   });
 };
 
-module.exports = { Rooms };
+module.exports = { getRooms };

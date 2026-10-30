@@ -2,7 +2,7 @@ var fs = require("fs");
 var trips = JSON.parse(fs.readFileSync("data/trips.json", "utf8"));
 
 /*Get Travel View */
-const travel = (req, res) => {
+const getTravel = (req, res) => {
   res.render("travel", {
     title: "Travlr Getaways",
     trips,
@@ -10,4 +10,4 @@ const travel = (req, res) => {
   });
 };
 
-module.exports = { travel };
+module.exports = { getTravel };
