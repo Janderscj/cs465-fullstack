@@ -31,30 +31,26 @@ if (process.platform === "win32") {
 }
 
 // configure for gracefull shutdown
-const gracefulShutdown = (msg, callback) => {
-  mongoose.connection.close(() => {
-    console.log(`Mongoose disconnected through ${msg}`);
-    callback();
-  });
+const gracefulShutdown = async (msg) => {
+  await mongoose.connection.close();
+  console.log(`Mongoose disconnected through ${msg}`);
 };
 
 // Event listeners to process gracefull shutdown
 
 // shutdown invoked by nodemon signal
-process.once("SIGUSR2", () => {
-  gracefulShutdown("nodemon restart", () => {
-    process.kill(process.pid, "SIGUSR2");
-  });
+process.once("SIGUSR2", async () => {
+  await gracefulShutdown("nodemon restart");
+  process.kill(process.pid, "SIGUSR2");
 });
-process.on("SIGINT", () => {
-  gracefulShutdown("app termination", () => {
-    process.exit(0);
-  });
+process.on("SIGINT", async () => {
+  await gracefulShutdown("app termination");
+  process.exit(0);
 });
 
 // Shutdown involde by container shutdown
-process.on("SIGTERM", () => {
-  gracefulShutdown("App shutdown");
+process.on("SIGTERM", async () => {
+  await gracefulShutdown("App shutdown");
   process.exit(0);
 });
 
