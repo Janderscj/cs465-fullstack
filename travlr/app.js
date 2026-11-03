@@ -11,7 +11,6 @@ var roomsRouter = require("./app_server/routes/rooms");
 var mealsRouter = require("./app_server/routes/meals");
 var contactRouter = require("./app_server/routes/contact");
 var apiRouter = require("./app_api/routes/index");
-var aboutRouter = require("./app_server/routes/about");
 var newsRouter = require("./app_server/routes/news");
 
 var handlebars = require("hbs");
@@ -40,7 +39,6 @@ app.use("/travel", travelRouter);
 app.use("/rooms", roomsRouter);
 app.use("/meals", mealsRouter);
 app.use("/contact", contactRouter);
-app.use("/about", aboutRouter);
 app.use("/news", newsRouter);
 app.use("/api", apiRouter);
 app.use(express.static(path.join(__dirname, "public")));
