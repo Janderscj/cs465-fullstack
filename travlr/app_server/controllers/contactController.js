@@ -2,7 +2,7 @@ var fs = require("fs");
 var contact = JSON.parse(fs.readFileSync("data/contact.json", "utf8"));
 
 /*Get Contact View */
-const getContact = (req, res) => {
+const getContactView = (req, res) => {
   res.render("contact", {
     title: "Contact",
     currentPage: "contact",
@@ -11,4 +11,4 @@ const getContact = (req, res) => {
   });
 };
 
-module.exports = { getContact };
+module.exports = { getContactView };
