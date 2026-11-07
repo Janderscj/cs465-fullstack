@@ -6,16 +6,13 @@ var logger = require("morgan");
 
 var indexRouter = require("./app_server/routes/indexRoute");
 var usersRouter = require("./app_server/routes/usersRoute");
-var travelRouter = require("./app_server/routes/travelRoute");
 var roomsRouter = require("./app_server/routes/roomsRoute");
-var mealsRouter = require("./app_server/routes/mealsRoute");
-var mealsRouter = require("./app_server/routes/meals");
+var travelRouter = require("./app_server/routes/travelRoute");
 var contactRouter = require("./app_server/routes/contactRoute");
+var mealsRouter = require("./app_server/routes/mealsRoute");
 var aboutRouter = require("./app_server/routes/aboutRoute");
 var newsRouter = require("./app_server/routes/newsRoute");
-var aboutRouter = require("./app_server/routes/about");
 var apiRouter = require("./app_api/routes/index");
-var newsRouter = require("./app_server/routes/news");
 
 var handlebars = require("hbs");
 
@@ -50,12 +47,12 @@ app.use("/api", apiRouter);
 app.use(express.static(path.join(__dirname, "public")));
 
 // catch 404 and forward to error handler
-app.use(function(req, res, next) {
+app.use(function (req, res, next) {
   next(createError(404));
 });
 
 // error handler
-app.use(function(err, req, res, next) {
+app.use(function (err, req, res, next) {
   // set locals, only providing error in development
   res.locals.message = err.message;
   res.locals.error = req.app.get("env") === "development" ? err : {};

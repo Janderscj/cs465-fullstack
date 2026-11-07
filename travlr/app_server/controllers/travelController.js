@@ -10,7 +10,7 @@ const options = {
 //var trips = JSON.parse(fs.readFileSync("data/trips.json", "utf8"));
 
 /*Get Travel View */
-const fetchTravelView = async (req, res, next) => {
+const getTravelView = async (req, res, next) => {
   await fetch(tripsEndpoint, options)
     .then((res) => res.json())
     .then((json) => {
@@ -33,4 +33,4 @@ const fetchTravelView = async (req, res, next) => {
     .catch((err) => res.status(500).send(err.message));
 };
 
-module.exports = { fetchTravelView };
+module.exports = { getTravelView };

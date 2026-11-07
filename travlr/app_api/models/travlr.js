@@ -11,5 +11,5 @@ const tripSchema = new mongoose.Schema({
   image: { type: String, required: true },
   description: { type: String, required: true },
 });
-const TripModel = mongoose.model("trips", tripSchema);
-module.exports = TripModel;
+const Trip = mongoose.model("trips", tripSchema);
+module.exports = Trip;
