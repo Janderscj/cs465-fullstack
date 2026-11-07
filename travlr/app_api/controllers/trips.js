@@ -6,16 +6,16 @@ const Model = mongoose.model("trips");
 // Regardless, response must include html status code
 // and json msg to req client
 const tripsList = async (req, res) => {
-  const q = await Model.find({}) // No filter, get all trips
+  const trips = await Model.find({}) // No filter, get all trips
     .exec();
-  console.log(q);
+  console.log(trips);
 
-  if (!q) {
+  if (!trips) {
     // DB returned no results
     return res.status(404).json({ msg: "Trips not found" });
   } else {
     // Success, DB returned results
-    return res.status(200).json(q);
+    return res.status(200).json(trips);
   }
 };
 
