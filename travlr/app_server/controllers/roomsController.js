@@ -5,7 +5,7 @@ var rooms = JSON.parse(
 );
 
 /*Get Rooms View */
-const getRooms = (req, res) => {
+const getRoomsView = (req, res) => {
   res.render("rooms", {
     title: "Rooms",
     currentPage: "rooms",
@@ -14,4 +14,4 @@ const getRooms = (req, res) => {
   });
 };
 
-module.exports = { getRooms };
+module.exports = { getRoomsView };

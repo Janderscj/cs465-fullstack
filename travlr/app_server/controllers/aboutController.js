@@ -2,7 +2,7 @@ var fs = require("fs");
 var aboutCtr = JSON.parse(fs.readFileSync("data/about.json", "utf8"));
 
 /*Get About View */
-const getAboutCtr = (req, res) => {
+const getAboutView = (req, res) => {
   res.render("about", {
     title: "About",
     currentPage: "about",
@@ -11,4 +11,4 @@ const getAboutCtr = (req, res) => {
   });
 };
 
-module.exports = { getAboutCtr };
+module.exports = { getAboutView };

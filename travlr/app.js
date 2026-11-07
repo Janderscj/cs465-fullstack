@@ -4,14 +4,14 @@ var path = require("path");
 var cookieParser = require("cookie-parser");
 var logger = require("morgan");
 
-var indexRouter = require("./app_server/routes/index");
-var usersRouter = require("./app_server/routes/users");
-var travelRouter = require("./app_server/routes/travel");
-var roomsRouter = require("./app_server/routes/rooms");
-var mealsRouter = require("./app_server/routes/meals");
-var contactRouter = require("./app_server/routes/contact");
-var aboutRouter = require("./app_server/routes/about");
-var newsRouter = require("./app_server/routes/news");
+var indexRouter = require("./app_server/routes/indexRoute");
+var usersRouter = require("./app_server/routes/usersRoute");
+var travelRouter = require("./app_server/routes/travelRoute");
+var roomsRouter = require("./app_server/routes/roomsRoute");
+var mealsRouter = require("./app_server/routes/mealsRoute");
+var contactRouter = require("./app_server/routes/contactRoute");
+var aboutRouter = require("./app_server/routes/aboutRoute");
+var newsRouter = require("./app_server/routes/newsRoute");
 
 var handlebars = require("hbs");
 
