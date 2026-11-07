@@ -5,7 +5,7 @@ var news = JSON.parse(
 );
 
 /*Get News View */
-const getNews = (req, res) => {
+const getNewsView = (req, res) => {
   res.render("news", {
     title: "News",
     currentPage: "news",
@@ -15,4 +15,4 @@ const getNews = (req, res) => {
   });
 };
 
-module.exports = { getNews };
+module.exports = { getNewsView };

@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 const Trip = require("../models/travlr"); // Register model
 const Model = mongoose.model("trips");
 
-//Get: Retrieve all trips
+// Get: Retrieve all trips
 // Regardless, response must include html status code
 // and json msg to req client
 const tripsList = async (req, res) => {
@@ -20,13 +20,13 @@ const tripsList = async (req, res) => {
 };
 
 const getTripByCode = async (req, res) => {
-  const q = await Model.findOne({ code: req.params.tripCode }).exec();
-  console.log(q);
+  const trip = await Trip.findOne({ code: req.params.tripCode }).exec();
+  console.log(trip);
 
-  if (!q) {
+  if (!trip) {
     return res.status(404).json({ msg: "Trip not found" });
   } else {
-    return res.status(200).json(q);
+    return res.status(200).json(trip);
   }
 };
 
