@@ -29,6 +29,9 @@ handlebars.registerPartials(__dirname + "/app_server/views/partials");
 require("./app_api/models/db");
 
 app.use(logger("dev"));
+app.use(express.json());
+app.use(express.urlencoded({ extended: false }));
+app.use(cookieParser());
 
 // Enable CORS before API routes and body parsing.
 app.use("/api", (req, res, next) => {
@@ -40,10 +43,6 @@ app.use("/api", (req, res, next) => {
   }
   next();
 });
-
-app.use(express.json());
-app.use(express.urlencoded({ extended: false }));
-app.use(cookieParser());
 
 // Mount routers
 app.use("/", indexRouter);

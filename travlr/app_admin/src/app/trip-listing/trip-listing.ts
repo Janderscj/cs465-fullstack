@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { Trip } from '../models/tripModel';
 import { TripCard } from '../trip-card/trip-card';
 import { TripDataService } from '../services/trip-data.service';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-trip-listing',
@@ -19,8 +20,13 @@ export class TripListing implements OnInit {
   constructor(
     private tripDataService: TripDataService,
     private changeDetector: ChangeDetectorRef,
+    private router: Router,
   ) {
     console.log('trip-listing constructor');
+  }
+
+  public addTrip(): void {
+    this.router.navigate(['/add-trip']);
   }
 
   private getTrips(): void {

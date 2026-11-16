@@ -6,6 +6,6 @@ export interface Trip {
   start: Date;
   resort: string;
   perPerson: string;
-  imageUrl: string;
+  image: string;
   description: string;
 }

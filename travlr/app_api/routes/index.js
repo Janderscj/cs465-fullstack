@@ -4,9 +4,15 @@ const router = express.Router();
 const tripsController = require("../controllers/trips");
 
 // Get all trips
-router.get("/trips", tripsController.tripsList);
+router
+  .route("/trips")
+  .get(tripsController.tripsList) // Get Method for retrieving all trips
+  .post(tripsController.tripsAddTrip); // Post Method for adding a trip
 
 // Get a trip by code
-router.get("/trips/:tripCode", tripsController.getTripByCode);
+router
+  .route("/trips/:tripCode")
+  .get(tripsController.getTripByCode)
+  .put(tripsController.tripsUpdateTrip);
 
 module.exports = router;
