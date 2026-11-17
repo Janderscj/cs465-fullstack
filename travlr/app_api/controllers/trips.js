@@ -61,24 +61,28 @@ const tripsAddTrip = async (req, res) => {
 // Regardless, response must include html status code
 // and json msg to req client
 const tripsUpdateTrip = async (req, res) => {
-  const updatedTrip = await Model.findOneAndUpdate(
-    { code: req.params.tripCode },
-    {
-      code: req.body.code,
-      name: req.body.name,
-      length: req.body.length,
-      start: req.body.start,
-      resort: req.body.resort,
-      perPerson: req.body.perPerson,
-      image: req.body.image,
-      description: req.body.description,
-    },
-  ).exec();
+  try {
+    const updatedTrip = await Model.findOneAndUpdate(
+      { code: req.params.tripCode },
+      {
+        code: req.body.code,
+        name: req.body.name,
+        length: req.body.length,
+        start: req.body.start,
+        resort: req.body.resort,
+        perPerson: req.body.perPerson,
+        image: req.body.image,
+        description: req.body.description,
+      },
+    ).exec();
 
-  if (!updatedTrip) {
-    return res.status(404).json({ err });
-  } else {
-    return res.status(201).json(updatedTrip);
+    if (!updatedTrip) {
+      return res.status(404).json({ err: "Trip not found" });
+    } else {
+      return res.status(201).json(updatedTrip);
+    }
+  } catch (err) {
+    return res.status(400).json({ err });
   }
 };
 
