@@ -28,7 +28,7 @@ export class TripDataService {
       throw new Error('You must log in before updating a trip.');
     }
 
-    return this.http.put<Trip>(`${this.url}/${formData.code}`, formData, {
+    return this.http.post<Trip>(`${this.url}/`, formData, {
       headers: { Authorization: `Bearer ${token}` },
     });
   }
