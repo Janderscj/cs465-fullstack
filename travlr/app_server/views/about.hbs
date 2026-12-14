@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>About - Travlr Getaways Web Template</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+
+<body>
+    <div id="background">
+        <div id="page">
+            {{> header}}
+            <div id="contents">
+                <div class="box">
+                    <div>
+                        <div class="body">
+                            <h1>About</h1>
+                            <h2>{{aboutCtr.[0].heading}}</h2>
+                            <p>{{{aboutCtr.[0].description}}}</p>
+                            <p>{{{aboutCtr.[0].description2}}}</p>
+                            <hr>
+                            <div class="ads">
+                                <h2>{{aboutCtr.[1].heading}}</h2>
+                                <p>{{aboutCtr.[1].description}}</p>
+
+                                <h2>{{aboutCtr.[2].heading}}</h2>
+                                <p>{{aboutCtr.[2].description}}</p>
+                            </div>
+
+                            <h2>{{aboutCtr.[3].heading}}</h2>
+                            <p>{{{aboutCtr.[3].description}}}</p>
+
+                            <h2>{{aboutCtr.[4].heading}}</h2>
+                            <p>{{{aboutCtr.[4].description}}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {{> footer}}
+        </div>
+</body>
+
+</html>

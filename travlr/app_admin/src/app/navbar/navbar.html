@@ -1,0 +1,33 @@
+<nav class="navbar navbar-expand navbar-light bg-light">
+  <a class="navbar-brand" routerLink="">
+    <img src="assets/images/logo.png" alt="Logo" />
+  </a>
+  <button
+    class="navbar-toggler"
+    type="button"
+    data-toggle="collapse"
+    data-target="#navbarNavAltMarkup"
+    aria-controls="navbarNavAltMarkup"
+    aria-expanded="false"
+    aria-label="Toggle navigation"
+  >
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav">
+      <a
+        class="nav-link"
+        routerLink=""
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >Trips</a
+      >
+    </div>
+  </div>
+  <div class="navbar-nav ml-auto">
+    <a class="nav-link" routerLink="login" *ngIf="!isLoggedIn()">Log In</a>
+    <button type="button" class="btn btn-link nav-link" (click)="onLogout()" *ngIf="isLoggedIn()">
+      Log Out
+    </button>
+  </div>
+</nav>
