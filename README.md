@@ -1,9 +1,27 @@
 # cs465-fullstack
 
-This course contributed to my professional development by providing hands-on experience building a complete full stack web application. Before this course, I had experience writing code and creating individual applications, but this project helped me understand how frontend interfaces, backend services, databases, and security mechanisms work together as a complete system. Developing the Travlr application gave me practical experience with technologies commonly used in modern web development and strengthened my understanding of the software development lifecycle.
+##Architecture
 
-Throughout the project, I developed skills in frontend development using HTML, JavaScript, Express, Handlebars, and Angular. I learned how single-page applications communicate with backend APIs and how reusable components can improve maintainability and efficiency. On the backend, I gained experience creating RESTful API endpoints, working with MongoDB and Mongoose, and implementing CRUD operations to manage application data.
+Compare and contrast the frontend types used in the project.
+The Travlr project used both Express with Handlebars and an Angular single-page application (SPA). Express generates complete HTML pages on the server and sends them to the browser, while the Angular SPA loads once and dynamically updates content through API calls. The SPA provides a more responsive user experience, but it is more complex because it requires client-side routing, state management, and authentication handling.
 
-One of the most valuable skills I gained was implementing authentication and security through JSON Web Tokens. Testing protected API endpoints helped me better understand authorization, endpoint security, and the challenges involved in securing web applications. I also strengthened my debugging and troubleshooting abilities by identifying issues through browser developer tools, API testing, and direct endpoint testing.
+Why did the backend use MongoDB?
+MongoDB was a good choice because it stores data as documents that closely resemble the JSON format used by the application's APIs. This allowed data to move efficiently between the database, backend, and frontend with minimal transformation. Its flexible schema also made it well suited for storing travel package information.
 
-Overall, this course has moved me closer to my goal of becoming a professional software engineer by giving me practical full stack development experience. The experience gained through the Travlr project has provided a solid foundation for future work with enterprise technologies and modern web application development.
+##Functionality
+
+How is JSON different from JavaScript, and how does JSON connect the frontend and backend?
+JavaScript is a programming language used to create application functionality, while JSON is a text-based format used to store and exchange data. In the Travlr application, JSON acted as the bridge between the frontend and backend. The backend API returned trip data as JSON, and the Angular frontend consumed that data to display information to users.
+
+Examples of refactoring and benefits of reusable UI components.
+During development, static content was replaced with data served through APIs and MongoDB, making the application more dynamic and maintainable. Code was also reorganized into reusable Angular components and services. Reusable UI components improved consistency, reduced duplicated code, simplified maintenance, and made future updates easier to implement.
+
+##Testing
+
+Methods, endpoints, and security in a full stack application.
+Endpoints are URLs that provide access to application functionality, while HTTP methods such as GET, POST, and PUT determine the action being performed. Testing involved verifying that endpoints returned the correct responses and handled errors appropriately. Security added additional complexity because protected endpoints required valid JWT authentication tokens, making it necessary to test both successful and failed authorization scenarios.
+
+##Reflection
+
+How has this course helped you reach your professional goals?
+This course helped me gain practical experience building and testing a complete full stack application. I developed skills in Angular, Express, Node.js, MongoDB, RESTful APIs, and JWT authentication. These experiences strengthened my understanding of how frontend and backend technologies work together, making me a more capable and marketable software development candidate.
